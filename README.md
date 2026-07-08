@@ -2,6 +2,22 @@
 
 Este repositório serve para gerenciar e documentar o progresso no estudo integrado de Baixo Nível. O cronograma foi estruturado em **Níveis e Combos**, conectando os conceitos teóricos de **Matemática** com suas aplicações práticas em **Sistemas Digitais** e **Arquitetura de Computadores**.
 
+## 📚 Links dos Livros Cadastrados
+
+Para facilitar o acesso rápido durante os ciclos de estudo, os materiais de referência estão centralizados abaixo:
+
+| Livro | Área de Estudo | Link de Acesso |
+| :--- | :--- | :--- |
+| **Sistemas Digitais: Princípios e Aplicações** | Circuitos Lógicos e Hardware | [Acessar PDF (Kufunda)](https://www.kufunda.net/publicdocs/Sistemas%20Digitais%20Princ%C3%ADpios%20e%20Aplica%C3%A7%C3%B5es%20(Ronald%20J.%20Tocci,%20Neal%20S.%20Widmer%20etc.).pdf) |
+| **Organização Estruturada de Computadores** | Arquitetura de CPUs e Computadores | [Acessar PDF (Archive.org)](https://dn790003.ca.archive.org/0/items/TanenbaumOrganizacaoEstruturadaDeComputadores6Ed/Tanenbaum-Organizacao%20Estruturada%20de%20Computadores%206Ed.pdf) |
+| **Fundamentos de Matemática Elementar (Vol. 1)** | Lógica, Conjuntos e Funções | [Acessar PDF (Degraus Concursos)](https://painel.degrausconcursos.com.br/wp-content/uploads/2023/11/FUNDAMENTOS-DA-MATEMATICA.pdf) |
+
+---
+
+### 📌 Notas de Uso no Repositório
+* **Leitura Cirúrgica:** Lembre-se de consultar apenas as seções mapeadas nos combos de leitura para evitar sobrecarga de conteúdo teórico.
+* **Aplicações:** Os códigos desenvolvidos com base nestas leituras teóricas (como simulações de portas lógicas ou Assembly) devem ser armazenados em pastas correspondentes a cada nível de estudo.
+
 ---
 
 ## 🟢 Nível 1: O Bit e a Lógica Pura
